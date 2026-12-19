@@ -8,7 +8,7 @@ Gosto de entender como as coisas funcionam, resolver problemas complexos e trans
 
 ### 🚀 Sobre mim
 
-- 🔹 Administradora de Redes na Cotripal Agropecuária Cooperativa.
+- 🔹 Administradora de Redes em uma Cooperativa.
 - 🌐 Experiência com ambientes de redes corporativas e infraestrutura distribuída.
 - 🔐 Atuação com soluções Fortinet, firewalls, VPNs e segurança de redes.
 - 📊 Monitoramento e observabilidade com Zabbix.
